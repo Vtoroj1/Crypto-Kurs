@@ -1,0 +1,36 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crypto.Core", "src\Crypto.Core\Crypto.Core.csproj", "{19E47B41-0464-4BBD-9424-C7B4DAB78001}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crypto.Server", "src\Crypto.Server\Crypto.Server.csproj", "{19E47B41-0464-4BBD-9424-C7B4DAB78002}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crypto.Client", "src\Crypto.Client\Crypto.Client.csproj", "{19E47B41-0464-4BBD-9424-C7B4DAB78003}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Crypto.Tests", "tests\Crypto.Tests\Crypto.Tests.csproj", "{19E47B41-0464-4BBD-9424-C7B4DAB78004}"
+EndProject
+Global
+    GlobalSection(SolutionConfigurationPlatforms) = preSolution
+        Debug|Any CPU = Debug|Any CPU
+        Release|Any CPU = Release|Any CPU
+    EndGlobalSection
+    GlobalSection(ProjectConfigurationPlatforms) = postSolution
+        {19E47B41-0464-4BBD-9424-C7B4DAB78001}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78001}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78001}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78001}.Release|Any CPU.Build.0 = Release|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78002}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78002}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78002}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78002}.Release|Any CPU.Build.0 = Release|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78003}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78003}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78003}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78003}.Release|Any CPU.Build.0 = Release|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78004}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78004}.Debug|Any CPU.Build.0 = Debug|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78004}.Release|Any CPU.ActiveCfg = Release|Any CPU
+        {19E47B41-0464-4BBD-9424-C7B4DAB78004}.Release|Any CPU.Build.0 = Release|Any CPU
+    EndGlobalSection
+EndGlobal

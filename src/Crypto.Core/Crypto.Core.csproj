@@ -1,0 +1,6 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>Crypto.Core</RootNamespace>
+    <AssemblyName>Crypto.Core</AssemblyName>
+  </PropertyGroup>
+</Project>
